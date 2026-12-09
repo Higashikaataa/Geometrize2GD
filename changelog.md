@@ -1,3 +1,7 @@
+# v1.3.0
+- Ported to Geometry Dash 2.2091 and Geode v6
+- File picker, popup and text inputs updated to the new Geode APIs
+
 # 1.2.6
 
 - Updated the mod ID
